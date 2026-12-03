@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/eaberrorpages",
+    "description": "Simple eZ Publish legacy extension providing a template with a search box for \"Page Not Found\" errors.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/eaberrorpages",
+    "authors": [
+        {
+            "name": "eab-dev",
+            "homepage": "https://github.com/eab-dev",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/eaberrorpages/issues",
+        "source": "https://github.com/se7enxweb/eaberrorpages"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "eaberrorpages",
+        "exponential-extension-name": "eaberrorpages",
+        "ezpublish-legacy-extension-name": "eaberrorpages"
+    }
+}

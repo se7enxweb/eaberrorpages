@@ -32,3 +32,5 @@ This extension licensed under [GNU General Public License v2.0](http://www.gnu.o
 4. Clear the cache:
 
         bin/php/ezcache.php --clear-all
+
+**Official status:** Officially Approved for Exponential 6.

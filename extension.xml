@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>EAB Error pages</name>
-        <version>0.9.0</version>
+        <version>0.0.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2009-2012 Enterprise AB Ltd</copyright>
         <license>GNU General Public License v2.0</license>
     </metadata>
